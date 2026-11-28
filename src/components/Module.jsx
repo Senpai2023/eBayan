@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { MODULES } from '../modules'
 import { inp, b, pri, gh, peso, cell, TAG } from '../ui'
 import { Modal } from './Common'
-import { Form } from './Form'
+import { Form } from './form'
 import { Certificate } from './Certificate'
 
 const parseCSV = (text) => {
