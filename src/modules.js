@@ -6,4 +6,4 @@ export const MODULES = {
   permits:{label:'Permits & Applications',fields:[['code','Permit no.','text',true],['type','Type','select',true,['Business Clearance','Building / Renovation','Event','Tricycle / Transport']],['applicant','Applicant','text',true],['business_or_project_name','Business or Project Name','text',true],['location_purok','Location','text',true],['application_date','Application Date','date',true],['expiry','Expiry date','date'],['status','Status','select',true,['Pending','Approved','Expired']]]},
 };
 
-console.log("Hello, world!");
+
